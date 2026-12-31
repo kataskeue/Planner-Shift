@@ -81,7 +81,7 @@ lines2 += [r"\bottomrule", r"\end{tabular}"]
 
 # 3. fig5_polish.pdf (2-panel, legends placed cleanly ABOVE subplots so ZERO overlap with bars/lines!)
 plt.rcParams.update({"font.size": 9.0, "axes.spines.top": False, "axes.spines.right": False})
-fig, axes = plt.subplots(1, 2, figsize=(9.6, 3.85))
+fig, axes = plt.subplots(1, 2, figsize=(9.6, 4.15))
 
 # Panel A: Coverage-Informativeness Trade-off vs Tempering gamma (HalfCheetah & Ant, 3-way disjoint)
 ax = axes[0]
@@ -103,7 +103,7 @@ ax.set_xlabel("Tempering Parameter $\\gamma$")
 ax.set_ylabel("Percentage (%)")
 ax.set_ylim(-2, 102)
 ax.set_xlim(0.02, 1.03)
-ax.set_title("(a) Coverage vs.\ $+\\infty$ Abstention (3-Way Disjoint)", pad=32)
+ax.set_title("(a) Coverage vs. $+\\infty$ Abstention (3-Way Disjoint)", pad=46)
 ax.legend(frameon=False, fontsize=7.2, loc="lower center", bbox_to_anchor=(0.5, 1.01), ncol=2)
 ax.grid(alpha=0.25)
 
@@ -124,7 +124,7 @@ ax.set_xticks(Ms)
 ax.set_xlabel("Adaptive CEM Iterations $M$")
 ax.set_ylabel("Coverage (%)")
 ax.set_ylim(-2, 105)
-ax.set_title("(b) Coverage Across Adaptive CEM Iterations", pad=32)
+ax.set_title("(b) Coverage Across Adaptive CEM Iterations", pad=46)
 ax.legend(frameon=False, fontsize=7.4, loc="lower center", bbox_to_anchor=(0.5, 1.01), ncol=2)
 ax.grid(alpha=0.25)
 
