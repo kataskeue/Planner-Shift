@@ -1,10 +1,11 @@
-\begin{tabular}{@{}lcccccc@{}}
+\begin{tabular}{@{}l|c|cccc|cccc@{}}
 \toprule
-Environment & Naive ($\mathcal{D}_{\mathrm{cal}}^{(2)}$) & Online PS & TS-Gauss ($\phi$) & TS-GMM ($\phi{+}z_0$) & TS-LR ($\phi{+}z_0$, $\gamma{=}0.5$) & TS-LR ($\phi{+}z_0$, $\gamma{=}1.0$) \\
+& Naive & \multicolumn{4}{c|}{3-Way Disjoint ($\gamma=0.20$, Low Abstention)} & \multicolumn{4}{c}{3-Way Disjoint ($\gamma=0.50$, High Coverage)} \\
+Environment ($N_2$, Ret.) & Cov. & Marg. & Inf. & Fin.\ Cov. & Med.\ $q$ & Marg. & Inf. & Fin.\ Cov. & Med.\ $q$ \\
 \midrule
-\texttt{HalfCheetah-v5} & 75.6\% & 80.1\% & 88.1\% & 86.5\% & \textbf{93.3\%} ($N_{\mathrm{eff}}{=}225$) & \textbf{98.1\%} \\
-\texttt{Hopper-v5} & 62.0\% & 79.7\% & 82.5\% & 97.9\% & \textbf{90.2\%} ($N_{\mathrm{eff}}{=}74$) & \textbf{94.8\%} \\
-\texttt{Walker2d-v5} & 60.3\% & 63.8\% & 90.7\% & 97.1\% & \textbf{91.0\%} ($N_{\mathrm{eff}}{=}72$) & \textbf{96.8\%} \\
-\texttt{Ant-v5} & 66.2\% & 70.3\% & 81.8\% & 78.7\% & \textbf{95.4\%} ($N_{\mathrm{eff}}{=}150$) & \textbf{98.6\%} \\
+\texttt{HalfCheetah} (480, 50) & 74.4\% & \textbf{81.5\%} & 0.0\% & 81.5\% & 5.13 & \textbf{89.5\%} & 44.4\% & 81.8\% & 4.33 \\
+\texttt{Hopper} (42, 102) & 58.2\% & \textbf{81.2\%} & 52.0\% & 49.9\% & 2.61 & \textbf{77.6\%} & 59.0\% & 36.3\% & 0.51 \\
+\texttt{Walker2d} (43, 37) & 31.6\% & \textbf{69.6\%} & 39.8\% & 55.1\% & 4.68 & \textbf{88.6\%} & 71.9\% & 62.7\% & 4.36 \\
+\texttt{Ant (105D)} (365, 42) & 64.8\% & \textbf{75.3\%} & 11.9\% & 73.4\% & 1.32 & \textbf{78.3\%} & 39.8\% & 67.9\% & 0.66 \\
 \bottomrule
 \end{tabular}
