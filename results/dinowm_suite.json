@@ -1,0 +1,242 @@
+[
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 0,
+    "mode": "standard",
+    "return_mean": -7.8557018680672215,
+    "return_std": 2.3474604853593504,
+    "coverage": 0.2916666666666667,
+    "exploit_gap": 0.18729098342134734
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 0,
+    "mode": "ensemble",
+    "return_mean": -8.289737732845456,
+    "return_std": 2.101890384654731,
+    "coverage": 1.0,
+    "exploit_gap": 0.5098018183690778
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 0,
+    "mode": "naive_cp",
+    "return_mean": -7.054826465378131,
+    "return_std": 2.021301766904131,
+    "coverage": 0.0,
+    "exploit_gap": 0.21448621832773163
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 0,
+    "mode": "ps_cwm",
+    "return_mean": -14.027281857251772,
+    "return_std": 3.321828722259328,
+    "coverage": 0.4583333333333333,
+    "exploit_gap": -0.6212233329272117
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 1,
+    "mode": "standard",
+    "return_mean": -8.42209961403518,
+    "return_std": 2.2078264081769046,
+    "coverage": 0.16666666666666666,
+    "exploit_gap": 0.702595492394908
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 1,
+    "mode": "ensemble",
+    "return_mean": -8.536569648359611,
+    "return_std": 2.282285724219735,
+    "coverage": 1.0,
+    "exploit_gap": 0.8147004841310007
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 1,
+    "mode": "naive_cp",
+    "return_mean": -8.13229169581501,
+    "return_std": 2.0393602819006516,
+    "coverage": 0.0,
+    "exploit_gap": 0.676390776142516
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 1,
+    "mode": "ps_cwm",
+    "return_mean": -16.145743767406756,
+    "return_std": 2.737881243223441,
+    "coverage": 0.4166666666666667,
+    "exploit_gap": -0.31156688340200855
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 2,
+    "mode": "standard",
+    "return_mean": -5.454898646511806,
+    "return_std": 1.6045103736717452,
+    "coverage": 0.625,
+    "exploit_gap": -0.2490901378790117
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 2,
+    "mode": "ensemble",
+    "return_mean": -6.332321533663642,
+    "return_std": 1.2485750762996926,
+    "coverage": 0.9583333333333334,
+    "exploit_gap": 0.41215651645365364
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 2,
+    "mode": "naive_cp",
+    "return_mean": -5.986787737711692,
+    "return_std": 1.5295667115882712,
+    "coverage": 0.0,
+    "exploit_gap": -0.10589134024620649
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Reacher-v5",
+    "seed": 2,
+    "mode": "ps_cwm",
+    "return_mean": -10.375203012049381,
+    "return_std": 2.9222045912649404,
+    "coverage": 0.75,
+    "exploit_gap": -0.24240875217288016
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 0,
+    "mode": "standard",
+    "return_mean": -19.45807524721418,
+    "return_std": 1.653985766544634,
+    "coverage": 0.625,
+    "exploit_gap": -0.4388360075231792
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 0,
+    "mode": "ensemble",
+    "return_mean": -19.195050057955534,
+    "return_std": 1.4463074590030263,
+    "coverage": 1.0,
+    "exploit_gap": -0.3921123439478409
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 0,
+    "mode": "naive_cp",
+    "return_mean": -19.467107774036194,
+    "return_std": 1.925484534556569,
+    "coverage": 0.9583333333333334,
+    "exploit_gap": -0.38974736530711906
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 0,
+    "mode": "ps_cwm",
+    "return_mean": -18.428232029991527,
+    "return_std": 1.6853253095451812,
+    "coverage": 0.9166666666666666,
+    "exploit_gap": -0.025259665267279924
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 1,
+    "mode": "standard",
+    "return_mean": -20.230953828372375,
+    "return_std": 1.870455240316103,
+    "coverage": 0.625,
+    "exploit_gap": -0.46792417139645665
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 1,
+    "mode": "ensemble",
+    "return_mean": -20.226031255588506,
+    "return_std": 1.8568340884566628,
+    "coverage": 1.0,
+    "exploit_gap": -0.3940036458246605
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 1,
+    "mode": "naive_cp",
+    "return_mean": -20.194662575078485,
+    "return_std": 1.9626160647084137,
+    "coverage": 0.9166666666666666,
+    "exploit_gap": -0.593476335916686
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 1,
+    "mode": "ps_cwm",
+    "return_mean": -18.646956521960057,
+    "return_std": 1.9894321607951402,
+    "coverage": 0.9583333333333334,
+    "exploit_gap": -0.694119539953634
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 2,
+    "mode": "standard",
+    "return_mean": -19.710369361240776,
+    "return_std": 1.1350126919785326,
+    "coverage": 0.5,
+    "exploit_gap": -0.1422145473156061
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 2,
+    "mode": "ensemble",
+    "return_mean": -19.580908600341616,
+    "return_std": 1.3279766104548472,
+    "coverage": 1.0,
+    "exploit_gap": -0.3229622629737062
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 2,
+    "mode": "naive_cp",
+    "return_mean": -19.500110182419945,
+    "return_std": 1.1374466528098894,
+    "coverage": 1.0,
+    "exploit_gap": -0.24529777193308322
+  },
+  {
+    "tag": "dinowm_3d",
+    "env": "Pusher-v5",
+    "seed": 2,
+    "mode": "ps_cwm",
+    "return_mean": -17.701848556468967,
+    "return_std": 0.9036170726135537,
+    "coverage": 0.7916666666666666,
+    "exploit_gap": -0.3130188864858357
+  }
+]

@@ -1,0 +1,15 @@
+\begin{tabular}{llccc}
+\toprule
+3D Visual Task (DINOv2) & Method & Return ($\uparrow$) & Exploit Gap ($\downarrow$) & Coverage ($\ge 90\%$) \\
+\midrule
+Reacher-v5 (RGB) & Standard CEM & -7.24 $\pm$ 1.29 & 0.21 $\pm$ 0.39 & 36.1\% \\
+ & Ensemble Penalty & -7.72 $\pm$ 0.99 & 0.58 $\pm$ 0.17 & \textbf{98.6\%} \\
+ & Naive Split CP & \textbf{-7.06} $\pm$ 0.88 & 0.26 $\pm$ 0.32 & 0.0\% \\
+ & PS-CWM (ours) & -13.52 $\pm$ 2.38 & \textbf{-0.39} $\pm$ 0.16 & 54.2\% \\
+\midrule
+Pusher-v5 (RGB) & Standard CEM & -19.80 $\pm$ 0.32 & -0.35 $\pm$ 0.15 & 58.3\% \\
+ & Ensemble Penalty & -19.67 $\pm$ 0.43 & -0.37 $\pm$ 0.03 & \textbf{100.0\%} \\
+ & Naive Split CP & -19.72 $\pm$ 0.34 & \textbf{-0.41} $\pm$ 0.14 & 95.8\% \\
+ & PS-CWM (ours) & \textbf{-18.26} $\pm$ 0.40 & -0.34 $\pm$ 0.27 & 88.9\% \\
+\bottomrule
+\end{tabular}
