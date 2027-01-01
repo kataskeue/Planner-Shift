@@ -1,23 +1,23 @@
 \begin{tabular}{llccc}
 \toprule
-INT4 Environment & Method & Return ($\uparrow$) & Exploit Gap ($\downarrow$) & Coverage ($\ge 90\%$) \\
+INT4 Environment & Method & Return ($\uparrow$) & Exploit Gap ($|{\cdot}|\downarrow$) & Coverage ($\ge 90\%$) \\
 \midrule
-HalfCheetah-v5 & Standard CEM & \textbf{36.3} $\pm$ 14.4 & 2.59 $\pm$ 1.10 & 30.2\% \\
- & Dithered CEM & 29.8 $\pm$ 17.9 & 2.58 $\pm$ 1.56 & 30.9\% \\
- & Ensemble Penalty & 28.5 $\pm$ 17.2 & 2.89 $\pm$ 1.77 & 47.5\% \\
- & Naive Split CP & 35.1 $\pm$ 19.8 & 1.91 $\pm$ 1.75 & \textbf{59.9\%} \\
- & PS-CWM (ours) & 35.6 $\pm$ 18.8 & 2.56 $\pm$ 1.13 & 58.6\% \\
+HalfCheetah-v5 & Standard CEM & \textbf{36.3} $\pm$ 17.7 & 2.59 $\pm$ 1.35 & 30.2 $\pm$ 11.8\% \\
+ & Dithered CEM & 29.8 $\pm$ 22.0 & 2.58 $\pm$ 1.92 & 30.9 $\pm$ 19.5\% \\
+ & Ensemble Penalty & 28.5 $\pm$ 21.1 & 2.89 $\pm$ 2.17 & 47.5 $\pm$ 30.6\% \\
+ & Naive Split CP & 35.1 $\pm$ 24.3 & \textbf{1.91} $\pm$ 2.15 & \textbf{59.9} $\pm$ 31.9\% \\
+ & PS-CWM (ours) & 35.6 $\pm$ 23.0 & 2.56 $\pm$ 1.38 & 58.6 $\pm$ 27.0\% \\
 \midrule
-Hopper-v5 & Standard CEM & 45.2 $\pm$ 4.5 & 4.91 $\pm$ 1.13 & 44.0\% \\
- & Dithered CEM & 44.2 $\pm$ 5.4 & 4.68 $\pm$ 1.34 & 43.4\% \\
- & Ensemble Penalty & 55.2 $\pm$ 15.3 & 4.03 $\pm$ 0.92 & 51.9\% \\
- & Naive Split CP & 58.7 $\pm$ 16.4 & 3.49 $\pm$ 0.82 & 63.9\% \\
- & PS-CWM (ours) & \textbf{91.7} $\pm$ 33.9 & 4.21 $\pm$ 1.81 & \textbf{76.2\%} \\
+Hopper-v5 & Standard CEM & 45.2 $\pm$ 5.5 & 4.91 $\pm$ 1.38 & 44.0 $\pm$ 26.2\% \\
+ & Dithered CEM & 44.2 $\pm$ 6.6 & 4.68 $\pm$ 1.64 & 43.4 $\pm$ 33.8\% \\
+ & Ensemble Penalty & 55.2 $\pm$ 18.8 & 4.03 $\pm$ 1.12 & 51.9 $\pm$ 18.8\% \\
+ & Naive Split CP & 58.7 $\pm$ 20.1 & \textbf{3.49} $\pm$ 1.00 & 63.9 $\pm$ 12.7\% \\
+ & PS-CWM (ours) & \textbf{91.7} $\pm$ 41.5 & 4.21 $\pm$ 2.21 & \textbf{76.2} $\pm$ 12.9\% \\
 \midrule
-Walker2d-v5 & Standard CEM & 113.4 $\pm$ 3.4 & 0.20 $\pm$ 1.79 & 48.8\% \\
- & Dithered CEM & \textbf{120.1} $\pm$ 1.0 & -0.78 $\pm$ 1.38 & 50.6\% \\
- & Ensemble Penalty & 115.1 $\pm$ 3.3 & -0.27 $\pm$ 1.18 & 64.8\% \\
- & Naive Split CP & 112.0 $\pm$ 7.6 & 0.13 $\pm$ 1.45 & 78.4\% \\
- & PS-CWM (ours) & 115.3 $\pm$ 11.3 & -1.03 $\pm$ 3.17 & \textbf{81.5\%} \\
+Walker2d-v5 & Standard CEM & 113.4 $\pm$ 4.1 & 0.20 $\pm$ 2.19 & 48.8 $\pm$ 28.1\% \\
+ & Dithered CEM & \textbf{120.1} $\pm$ 1.2 & -0.78 $\pm$ 1.69 & 50.6 $\pm$ 21.5\% \\
+ & Ensemble Penalty & 115.1 $\pm$ 4.0 & -0.27 $\pm$ 1.44 & 64.8 $\pm$ 13.0\% \\
+ & Naive Split CP & 112.0 $\pm$ 9.3 & \textbf{0.13} $\pm$ 1.77 & 78.4 $\pm$ 16.0\% \\
+ & PS-CWM (ours) & 115.3 $\pm$ 13.8 & -1.03 $\pm$ 3.89 & \textbf{81.5} $\pm$ 28.9\% \\
 \bottomrule
 \end{tabular}
